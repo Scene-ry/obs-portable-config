@@ -1338,7 +1338,7 @@
             "versioned_id": "text_gdiplus_v2",
             "settings": {
                 "extents": true,
-                "text": "285",
+                "text": "240",
                 "font": {
                     "face": "Consolas",
                     "flags": 0,
@@ -1373,7 +1373,7 @@
             "versioned_id": "text_gdiplus_v2",
             "settings": {
                 "extents": true,
-                "text": "201",
+                "text": "251",
                 "font": {
                     "face": "Consolas",
                     "style": "Regular",
@@ -6137,7 +6137,7 @@
                     {
                         "name": "LM2",
                         "source_uuid": "c791ddcb-78d0-4aac-bcdd-afdb5bf869b1",
-                        "visible": false,
+                        "visible": true,
                         "locked": true,
                         "rot": 0.0,
                         "scale_ref": {
@@ -6469,7 +6469,7 @@
                     {
                         "name": "LM3",
                         "source_uuid": "cd99c9f4-5380-4a7f-84bc-0a6da6591431",
-                        "visible": true,
+                        "visible": false,
                         "locked": false,
                         "rot": 0.0,
                         "scale_ref": {
@@ -8123,7 +8123,7 @@
                             "duration": 0
                         },
                         "private_settings": {
-                            "collapsed": true
+                            "collapsed": false
                         }
                     },
                     {
