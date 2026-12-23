@@ -1338,7 +1338,7 @@
             "versioned_id": "text_gdiplus_v2",
             "settings": {
                 "extents": true,
-                "text": "240",
+                "text": "450",
                 "font": {
                     "face": "Consolas",
                     "flags": 0,
@@ -1373,7 +1373,7 @@
             "versioned_id": "text_gdiplus_v2",
             "settings": {
                 "extents": true,
-                "text": "251",
+                "text": "41",
                 "font": {
                     "face": "Consolas",
                     "style": "Regular",
